@@ -1,0 +1,4 @@
+﻿  glad.c
+  Source1.cpp
+C:\Users\USER\source\repos\OpenGL\Source1.cpp(94,3): warning C4551: function call missing argument list
+  OpenGL.vcxproj -> C:\Users\USER\source\repos\OpenGL\x64\Debug\OpenGL.exe
